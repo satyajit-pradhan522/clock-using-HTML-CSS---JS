@@ -24,7 +24,7 @@ The clock displays real-time hours, minutes, and seconds with a clean UI.
 
 ## 📸 Screenshot  
 
-![Digital Clock Screenshot](./screenshot.png)  
+![Digital Clock Screenshot](ClockUsing_HTML_CSS_&_JS/Screenshot.png)  
  
 
 ---
